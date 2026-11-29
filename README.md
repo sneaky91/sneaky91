@@ -31,6 +31,7 @@ Location:
 
 Main Language:
   - Python 🐍
+  - javascript
 
 Currently Learning:
   - FastAPI
@@ -48,12 +49,9 @@ Interests:
   - Linux Servers
   - QA engineering
 Favorite OS:
-  - Linux ❤️
-  - Windows ❤️
+  - Linux 
+  - Windows 
 
-Favorite linux Distro:
-  - Debian ❤️
-  - Fedora ❤️
 ```
 
 ---
