@@ -46,7 +46,7 @@ Interests:
   - REST APIs
   - Databases
   - Linux Servers
-
+  - QA engineering
 Favorite OS:
   - Linux ❤️
   - Windows ❤️
